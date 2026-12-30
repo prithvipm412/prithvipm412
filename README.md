@@ -11,7 +11,7 @@
 <a href="https://github.com/prithvipm412?tab=repositories">all repos</a> ·
 <a href="https://x.com/Prithvi_muclb">x</a> ·
 <a href="https://instagram.com/areyouprithvi">instagram</a> ·
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">linkedin</a>
+<a href="https://www.linkedin.com/in/prithvi-muchalambe-3a130b2b4/">linkedin</a>
 </sub>
 
 <sub><sub>auto-generated daily · last update <!--UPDATED-->2026-12-30<!--/UPDATED--></sub></sub>
